@@ -1,0 +1,560 @@
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  box-sizing: border-box;
+}
+body {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  /* background-image: linear-gradient(to bottom, #00ffff5b, #3b0e89); */
+  /* background-size: cover; */
+  background-color: #250e40;
+}
+html {
+  scroll-behavior: smooth;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+/* -------------------------------------> Start Global Roles <------------------------------------------ */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1170;
+  }
+}
+/* -------------------------------------> End Global Roles <------------------------------------------ */
+/* -------------------------------------> Start Componant <------------------------------------------ */
+.main-heading {
+  text-align: center;
+}
+.main-heading h2 {
+  position: relative;
+  font-size: 40px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #00ffff;
+  padding-bottom: 20px;
+  filter: drop-shadow(0 0 5px #00ffff);
+  margin-bottom: 20px;
+}
+.main-heading h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background-image: linear-gradient(to right, #00ffff, #fb00ff);
+}
+.main-heading p {
+  font-size: 25px;
+  color: #eee;
+  line-height: 2;
+}
+@media (max-width: 767px) {
+  .main-heading p {
+    font-size: 18px;
+  }
+}
+/* -------------------------------------> End Componant <------------------------------------------ */
+/* -------------------------------------> Start Nav-Bar <------------------------------------------ */
+header {
+  padding: 30px 20px;
+  background-color: #1a0b2e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+header .logo {
+  display: flex;
+  align-items: center;
+}
+header .logo i {
+  color: #f97316;
+  font-size: 22px;
+  margin-right: 10px;
+  filter: drop-shadow(0px 0px 5px #f97316);
+}
+header .logo h2 {
+  font-weight: bold;
+  color: #00ffff;
+  filter: drop-shadow(0px 0px 5px #00ffff);
+}
+@media (max-width: 767px) {
+  header .logo h2 {
+    font-size: 18px;
+  }
+}
+header nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+header nav i {
+  font-size: 23px;
+  color: #eee;
+}
+@media (max-width: 767px) {
+  header nav {
+    justify-content: flex-end;
+  }
+  header nav i {
+    margin-right: 20px;
+  }
+}
+@media (min-width: 768px) {
+  header nav i {
+    display: none !important;
+  }
+}
+header nav .links {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 767px) {
+  header nav .links {
+    display: none;
+  }
+  header nav i:hover + .links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1a0b2eb6;
+    width: 100%;
+    align-items: flex-start;
+    z-index: 1111;
+  }
+}
+header nav .links li a {
+  display: block;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  color: #eee;
+  transition: 0.3s;
+}
+@media (max-width: 767px) {
+  header nav .links li a {
+    padding: 20px;
+  }
+}
+header nav .links li a:hover {
+  color: #00ffff;
+  filter: drop-shadow(0px 0px 5px #00ffff);
+}
+header .button {
+  display: block;
+  padding: 15px 25px;
+  transform: skewX(-15deg);
+  background-image: linear-gradient(to right, #00ffff, #fb00ff);
+  color: black;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: 0.3s;
+}
+@media (max-width: 767px) {
+  header .button {
+    padding: 10px;
+    font-size: 10px;
+  }
+}
+header .button:hover {
+  transform: skewX(10deg);
+}
+/* -------------------------------------> End Nav-Bar <------------------------------------------ */
+/* -------------------------------------> Start Landing <------------------------------------------ */
+.landing {
+  background-image:
+    linear-gradient(to bottom right, #00ffff63, #7c3aed5b), url(../imgs/bg.jpg);
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+}
+.landing .container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.landing .container h2 {
+  text-transform: uppercase;
+  font-size: 80px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  position: relative;
+}
+.landing .container h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 51%;
+  height: 3px;
+  background-image: linear-gradient(
+    to right,
+    #00ffff 52%,
+    transparent,
+    #fb00ff
+  );
+}
+@media (max-width: 767px) {
+  .landing .container h2 {
+    font-size: 60px;
+    padding-bottom: 10px;
+  }
+  .landing .container h2::after {
+    width: 98%;
+  }
+}
+.landing .container h2 .one {
+  color: #00ffff;
+  filter: drop-shadow(0px 0px 5px #00ffff);
+}
+.landing .container h2 span {
+  color: #fb00ff;
+  filter: drop-shadow(0px 0px 5px #fb00ff);
+}
+.landing .container p {
+  color: #eee;
+  font-size: 20px;
+  padding: 0px 50px;
+  line-height: 2;
+  margin-bottom: 40px;
+}
+@media (max-width: 767px) {
+  .landing .container p {
+    padding: 0 10px;
+  }
+}
+.landing .container .buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.landing .container .button {
+  padding: 15px 30px;
+  display: block;
+  transform: skewX(-15deg);
+  border: none;
+  transition: 0.3s;
+}
+.landing .container .button:hover {
+  transform: skewX(15deg);
+}
+.landing .container .btn-1 {
+  margin-right: 40px;
+  background-image: linear-gradient(to right, #00ffff, #fb00ff);
+}
+.landing .container .btn-2 {
+  border-top: 1px solid #00ffff;
+  border-bottom: 1px solid #00ffff;
+  color: #00ffff;
+}
+@media (max-width: 767px) {
+  .landing .container .button {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+}
+/* -------------------------------------> End Landing <------------------------------------------ */
+/* -------------------------------------> Start Features <------------------------------------------ */
+.features {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  /* background-image: linear-gradient(to top, rgba(128, 128, 128, 0.518), rgba(128, 128, 128, 0.587)); */
+}
+.features .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-column-gap: 30px;
+  grid-row-gap: 50px;
+}
+.features .container .box {
+  text-align: center;
+}
+.features .container .box h2 {
+  font-size: 50px;
+  font-weight: bold;
+  background-image: linear-gradient(to right, #00ffff, #fb00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+}
+.features .container .box p {
+  text-transform: uppercase;
+  color: #eee;
+}
+/* -------------------------------------> End Features <------------------------------------------ */
+/* -------------------------------------> Start Core System <------------------------------------------ */
+.core-system {
+  padding: 60px 40px;
+  background-image:
+    linear-gradient(to bottom right, #00ffff63, #7c3aed5b),
+    url(../imgs/landing.jpg);
+  background-size: cover;
+}
+.core-system .core-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 40px;
+  padding: 0 20px;
+  margin-top: 50px;
+}
+.core-system .core-container .box {
+  padding: 40px 20px;
+  background-color: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border-radius: 20px 0 20px 0;
+}
+.core-system .core-container .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(to bottom right, #00ffff, #7c3aed);
+  width: 50px;
+  height: 50px;
+  border-radius: 20px 0 20px 0;
+  margin-bottom: 20px;
+}
+.core-system .core-container .icon img {
+  width: 25px;
+}
+.core-system .core-container .box .text h3 {
+  color: #00ffff;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+.core-system .core-container .box .text p {
+  margin-top: 20px;
+  line-height: 1.8;
+  color: #eee;
+}
+/* -------------------------------------> End Core System <------------------------------------------ */
+/* -------------------------------------> Start Access <------------------------------------------ */
+.access {
+  padding: 60px 20px;
+  background-image:
+    linear-gradient(to bottom right, #00ffff63, #7c3aed5b),
+    url(../imgs/levels.jpg);
+  background-size: cover;
+}
+.access .access-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  gap: 40px;
+  place-items: center;
+}
+.access .access-container .box {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  padding: 40px 70px;
+  border-radius: 30px 0 30px 0;
+  position: relative;
+}
+.access .access-container .box::before {
+  content: "";
+  position: absolute;
+  height: 93.5%;
+  width: 1px;
+  background-color: #00ffff;
+  left: 0;
+}
+.access .access-container .box::after {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 93.5%;
+  background-color: #00ffff;
+  top: 0;
+  right: 0;
+}
+.access .access-container .box h3 {
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #00ffff;
+  filter: drop-shadow(0 0 1px #00ffff);
+  margin-bottom: 40px;
+}
+.access .access-container .box p {
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+  filter: drop-shadow(0 0 5px #00ffff);
+  margin-bottom: 20px;
+}
+.access .access-container .box span {
+  display: block;
+  text-transform: uppercase;
+  color: #eee;
+  margin-bottom: 70px;
+}
+.access .access-container .box ul {
+  text-align: left;
+}
+.access .access-container .box ul li {
+  color: #eee;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+  position: relative;
+}
+.access .access-container .box ul li::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent transparent #00ffff;
+  filter: drop-shadow(0 0 2px #00ffff);
+}
+/* -------------------------------------> End Access <------------------------------------------ */
+/* -------------------------------------> Start Contact <------------------------------------------ */
+.contact {
+  padding-top: 60px;
+  background-image: url(../imgs/contact.jpg);
+  background-size: cover;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  width: 45%;
+  padding: 20px 50px;
+  margin: auto;
+  margin-top: 50px;
+  border-radius: 20px 0 0 0;
+}
+@media (max-width: 767px) {
+  .contact form {
+    width: 95%;
+  }
+}
+.contact form div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+.contact form div label {
+  text-transform: uppercase;
+  color: #00ffff;
+  font-size: 20px;
+  filter: drop-shadow(0 0 2px #00ffff);
+  margin-bottom: 10px;
+}
+.contact form div input {
+  width: 100%;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: none;
+  outline: none;
+  border-radius: 10px 0 10px 0;
+  caret-color: #00ffff;
+  color: white;
+}
+.contact form div textarea {
+  width: 100%;
+  height: 150px;
+  padding: 15px;
+  border-radius: 20px 0 20px 0;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  outline: none;
+  caret-color: #00ffff;
+  color: white;
+}
+.contact form div input[type="submit"] {
+  background-color: #00ffff;
+  box-shadow: 0 0 3px #00ffff;
+  font-size: 20px;
+  transition: 0.3s;
+}
+.contact form div input[type="submit"]:hover {
+  box-shadow: 0 0 10px #00ffff;
+}
+/* -------------------------------------> End Contact <------------------------------------------ */
+/* -------------------------------------> Start Footer <------------------------------------------ */
+footer {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  text-align: center;
+}
+footer .links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+footer .links span {
+  display: block;
+  margin-left: 30px;
+  color: #eee;
+  position: relative;
+}
+footer .links span:not(:last-child)::after {
+  content: ".";
+  position: absolute;
+  margin-left: 10px;
+  margin-bottom: 15px;
+  color: #00ffff;
+  font-size: 18px;
+}
+@media (max-width: 767px) {
+  footer .links span {
+    margin-left: 15px;
+    font-size: 10px;
+  }
+  footer .links span:not(:last-child)::after {
+    display: none;
+  }
+}
+footer p {
+  color: #eee;
+  line-height: 2;
+  padding: 20px;
+}
+footer p span {
+  color: #00ffff;
+  filter: drop-shadow(0 0 3px #00ffff);
+  font-weight: bold;
+}
+@media (max-width: 767px) {
+  footer p {
+    font-size: 12px;
+  }
+}
+/* -------------------------------------> End Footer <------------------------------------------ */
